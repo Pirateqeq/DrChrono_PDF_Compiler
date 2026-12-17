@@ -1,0 +1,43 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python / virtualenv
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# Django artifacts
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+
+# Test / coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.vscode/
+.VSCodeCounter/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local-only notes (kept on disk, never committed)
+/CLAUDE.md
+/ARCHITECTURE.md
+/REDESIGN.md
+/VERIFY_PLAN.md
+/CORE_PLAN.md
+/SEARCH_APPTS_PLAN.md
+/PDF_PLAN.md
+/TEST_PLAN.md
+/Template_Integration_Plan.md
