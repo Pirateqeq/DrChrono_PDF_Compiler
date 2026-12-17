@@ -29,6 +29,15 @@ htmlcov/
 Thumbs.db
 
 # Logs
-TEST_PLAN.md
-Template_Integration_Plan.md
 *.log
+
+# Local-only notes (kept on disk, never committed)
+/CLAUDE.md
+/ARCHITECTURE.md
+/REDESIGN.md
+/VERIFY_PLAN.md
+/CORE_PLAN.md
+/SEARCH_APPTS_PLAN.md
+/PDF_PLAN.md
+/TEST_PLAN.md
+/Template_Integration_Plan.md
